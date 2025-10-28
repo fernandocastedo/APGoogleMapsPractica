@@ -51,7 +51,7 @@ public class MainActivity extends AppCompatActivity implements OnMapReadyCallbac
 
         LatLng primos = new LatLng(-17.809173, -63.198597);
         myMap.moveCamera(CameraUpdateFactory.newLatLngZoom(primos, 15));
-        myMap.addMarker(new MarkerOptions().position(tios).title("Primos"));
+        myMap.addMarker(new MarkerOptions().position(primos).title("Primos"));
 
     }
     @Override
